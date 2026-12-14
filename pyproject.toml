@@ -9,7 +9,7 @@ dependencies = [
     "PyYAML==6.0.4",
     "pandas==2.3.3",
     "requests",
-    "protobuf==7.36.2",
+    "protobuf==7.37.0",
     "anduril-lattice-sdk-grpc-python==1.86.0.1.20261211225441",
     "anduril-lattice-sdk-protocolbuffers-python==37.0.0.1.20261211225441",
     "anduril-lattice-sdk-protocolbuffers-pyi==37.0.0.1.20261211225441",
